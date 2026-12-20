@@ -1,0 +1,17 @@
+# Render Blueprint: one free web service runs the game server, account API and WebSockets.
+# Render dashboard -> New -> Blueprint -> pick this repo. (Or create a Web Service by hand with the same commands.)
+services:
+  - type: web
+    name: moertal-kombat
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # Where accounts + W/L records are stored. On the free plan this disk is wiped on every
+      # redeploy/restart; see README "Keeping account records".
+      - key: DATA_DIR
+        value: ./data

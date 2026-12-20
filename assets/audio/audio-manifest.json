@@ -1,0 +1,278 @@
+{
+  "format": "mp3, mono, 44.1kHz",
+  "sounds": {
+    "sfx/hit_light": {
+      "file": "sfx/hit_light.mp3",
+      "seconds": 0.1,
+      "use": "Light attack connects"
+    },
+    "sfx/hit_heavy": {
+      "file": "sfx/hit_heavy.mp3",
+      "seconds": 0.35,
+      "use": "Heavy attack connects (pair with screen shake)"
+    },
+    "sfx/kick_hit": {
+      "file": "sfx/kick_hit.mp3",
+      "seconds": 0.18,
+      "use": "Kick-style hit connects, alternate to hit_light/hit_heavy for variety"
+    },
+    "sfx/block": {
+      "file": "sfx/block.mp3",
+      "seconds": 0.3,
+      "use": "Attack is blocked"
+    },
+    "sfx/whoosh_light": {
+      "file": "sfx/whoosh_light.mp3",
+      "seconds": 0.16,
+      "use": "Light attack swing (plays on every light attack, hit or miss)"
+    },
+    "sfx/whoosh_heavy": {
+      "file": "sfx/whoosh_heavy.mp3",
+      "seconds": 0.34,
+      "use": "Heavy attack swing"
+    },
+    "sfx/jump": {
+      "file": "sfx/jump.mp3",
+      "seconds": 0.13,
+      "use": "Jump"
+    },
+    "sfx/land": {
+      "file": "sfx/land.mp3",
+      "seconds": 0.12,
+      "use": "Landing from a jump"
+    },
+    "sfx/ko": {
+      "file": "sfx/ko.mp3",
+      "seconds": 1.87,
+      "use": "Final KO hit (slow-mo moment)"
+    },
+    "sfx/hitspark_crit": {
+      "file": "sfx/hitspark_crit.mp3",
+      "seconds": 0.35,
+      "use": "Counter hit or big combo finisher"
+    },
+    "sfx/taunt": {
+      "file": "sfx/taunt.mp3",
+      "seconds": 0.26,
+      "use": "Generic taunt blip (Q)"
+    },
+    "specials/energy_punch": {
+      "file": "specials/energy_punch.mp3",
+      "seconds": 0.57,
+      "use": "Special move for 1 Classic Moe"
+    },
+    "specials/spear_chain": {
+      "file": "specials/spear_chain.mp3",
+      "seconds": 0.6,
+      "use": "Special move for 2 Yellow-mask ninja Moe"
+    },
+    "specials/ice_blast": {
+      "file": "specials/ice_blast.mp3",
+      "seconds": 1.24,
+      "use": "Special move for 3 Blue-mask ninja Moe"
+    },
+    "specials/teleport": {
+      "file": "specials/teleport.mp3",
+      "seconds": 1.4,
+      "use": "Special move for 4 Hooded Moe"
+    },
+    "specials/hat_spin": {
+      "file": "specials/hat_spin.mp3",
+      "seconds": 0.7,
+      "use": "Special move for 5 Straw hat Moe"
+    },
+    "specials/heavy_stomp": {
+      "file": "specials/heavy_stomp.mp3",
+      "seconds": 1.87,
+      "use": "Special move for 6 Skull mask Moe"
+    },
+    "specials/counter_ding": {
+      "file": "specials/counter_ding.mp3",
+      "seconds": 1.12,
+      "use": "Special move for 7 Tan hood + sunglasses Moe"
+    },
+    "specials/quick_slashes": {
+      "file": "specials/quick_slashes.mp3",
+      "seconds": 0.38,
+      "use": "Special move for 8 Purple ninja Moe"
+    },
+    "specials/eye_laser": {
+      "file": "specials/eye_laser.mp3",
+      "seconds": 0.38,
+      "use": "Special move for 9 Red visor cyborg Moe"
+    },
+    "specials/hammer_slam": {
+      "file": "specials/hammer_slam.mp3",
+      "seconds": 2.23,
+      "use": "Special move for 10 Gold crown Moe"
+    },
+    "specials/dash": {
+      "file": "specials/dash.mp3",
+      "seconds": 0.22,
+      "use": "Special move for 11 Winged helmet Moe"
+    },
+    "specials/split_punch": {
+      "file": "specials/split_punch.mp3",
+      "seconds": 0.77,
+      "use": "Special move for 12 Sunglasses Moe"
+    },
+    "specials/ground_pound": {
+      "file": "specials/ground_pound.mp3",
+      "seconds": 1.67,
+      "use": "Special move for 13 Bald sunglasses Moe"
+    },
+    "specials/fireball": {
+      "file": "specials/fireball.mp3",
+      "seconds": 1.42,
+      "use": "Special move for 14 Red headband Moe"
+    },
+    "specials/lightning_dive": {
+      "file": "specials/lightning_dive.mp3",
+      "seconds": 2.12,
+      "use": "Special move for 15 Blue lightning eyes Moe"
+    },
+    "specials/fire_burst": {
+      "file": "specials/fire_burst.mp3",
+      "seconds": 1.29,
+      "use": "Special move for 16 Gold-mask hooded Moe"
+    },
+    "specials/rage_mode": {
+      "file": "specials/rage_mode.mp3",
+      "seconds": 1.1,
+      "use": "Special move for 17 War paint Moe"
+    },
+    "specials/acid_spit": {
+      "file": "specials/acid_spit.mp3",
+      "seconds": 0.4,
+      "use": "Special move for 18 Green glowing mask Moe"
+    },
+    "specials/flying_kick": {
+      "file": "specials/flying_kick.mp3",
+      "seconds": 0.5,
+      "use": "Special move for 19 Long hair Moe"
+    },
+    "specials/chain_lightning": {
+      "file": "specials/chain_lightning.mp3",
+      "seconds": 0.7,
+      "use": "Special move for 20 Purple lightning eyes Moe"
+    },
+    "specials/steal_swirl": {
+      "file": "specials/steal_swirl.mp3",
+      "seconds": 1.68,
+      "use": "Special move for 21 Purple hood glowing eyes Moe"
+    },
+    "specials/make_it_rain": {
+      "file": "specials/make_it_rain.mp3",
+      "seconds": 0.8,
+      "use": "Special move for 22 Honourary Moe (Zein): cash throw"
+    },
+    "specials/briefcase_blast": {
+      "file": "specials/briefcase_blast.mp3",
+      "seconds": 3.04,
+      "use": "Special move for 22 Honourary Moe (Zein): briefcase super / Moetality"
+    },
+    "specials/glasses_glint": {
+      "file": "specials/glasses_glint.mp3",
+      "seconds": 1.15,
+      "use": "Special move for 22 Honourary Moe (Zein): taunt"
+    },
+    "ui/move": {
+      "file": "ui/move.mp3",
+      "seconds": 0.04,
+      "use": "Cursor moves on menus / character grid"
+    },
+    "ui/confirm": {
+      "file": "ui/confirm.mp3",
+      "seconds": 0.15,
+      "use": "Menu confirm"
+    },
+    "ui/back": {
+      "file": "ui/back.mp3",
+      "seconds": 0.15,
+      "use": "Menu back / cancel"
+    },
+    "ui/random": {
+      "file": "ui/random.mp3",
+      "seconds": 0.47,
+      "use": "Random Moe roulette"
+    },
+    "ui/lock_in": {
+      "file": "ui/lock_in.mp3",
+      "seconds": 1.32,
+      "use": "Fighter locked in on character select"
+    },
+    "announcer/round": {
+      "file": "announcer/round.mp3",
+      "seconds": 1.87,
+      "use": "ROUND 1/2/3 text appears"
+    },
+    "announcer/fight": {
+      "file": "announcer/fight.mp3",
+      "seconds": 2.4,
+      "use": "FIGHT! text appears"
+    },
+    "announcer/finish": {
+      "file": "announcer/finish.mp3",
+      "seconds": 3.0,
+      "use": "Moetality input window opens (ominous)"
+    },
+    "announcer/moetality": {
+      "file": "announcer/moetality.mp3",
+      "seconds": 3.52,
+      "use": "MOETALITY! (finisher landed)"
+    },
+    "announcer/victory": {
+      "file": "announcer/victory.mp3",
+      "seconds": 2.13,
+      "use": "Round or match won (<NAME> WINS)"
+    },
+    "announcer/time_up": {
+      "file": "announcer/time_up.mp3",
+      "seconds": 0.7,
+      "use": "Timer hits zero"
+    },
+    "announcer/perfect": {
+      "file": "announcer/perfect.mp3",
+      "seconds": 1.74,
+      "use": "Flawless round (no damage taken)"
+    },
+    "music/fight_loop": {
+      "file": "music/fight_loop.ogg",
+      "fallback": "music/fight_loop.mp3",
+      "seconds": 27.43,
+      "use": "Loop during fights (seamless loop)"
+    },
+    "music/menu_loop": {
+      "file": "music/menu_loop.ogg",
+      "fallback": "music/menu_loop.mp3",
+      "seconds": 19.2,
+      "use": "Loop on title and character select (seamless loop)"
+    }
+  },
+  "specials_by_fighter": {
+    "energy_punch": "1 Classic Moe",
+    "spear_chain": "2 Yellow-mask ninja Moe",
+    "ice_blast": "3 Blue-mask ninja Moe",
+    "teleport": "4 Hooded Moe",
+    "hat_spin": "5 Straw hat Moe",
+    "heavy_stomp": "6 Skull mask Moe",
+    "counter_ding": "7 Tan hood + sunglasses Moe",
+    "quick_slashes": "8 Purple ninja Moe",
+    "eye_laser": "9 Red visor cyborg Moe",
+    "hammer_slam": "10 Gold crown Moe",
+    "dash": "11 Winged helmet Moe",
+    "split_punch": "12 Sunglasses Moe",
+    "ground_pound": "13 Bald sunglasses Moe",
+    "fireball": "14 Red headband Moe",
+    "lightning_dive": "15 Blue lightning eyes Moe",
+    "fire_burst": "16 Gold-mask hooded Moe",
+    "rage_mode": "17 War paint Moe",
+    "acid_spit": "18 Green glowing mask Moe",
+    "flying_kick": "19 Long hair Moe",
+    "chain_lightning": "20 Purple lightning eyes Moe",
+    "steal_swirl": "21 Purple hood glowing eyes Moe",
+    "make_it_rain": "22 Honourary Moe (Zein): cash throw",
+    "briefcase_blast": "22 Honourary Moe (Zein): briefcase super / Moetality",
+    "glasses_glint": "22 Honourary Moe (Zein): taunt"
+  }
+}

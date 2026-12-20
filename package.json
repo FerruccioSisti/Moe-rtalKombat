@@ -1,0 +1,35 @@
+{
+  "name": "moertal-kombat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MOERTAL KOMBAT - a browser fighting game where every fighter is Moe.",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c red,blue \"cross-env NODE_ENV=development tsx watch server/main.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "tsx server/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx scripts/sim-test.ts && tsx scripts/net-test.ts",
+    "test:sim": "tsx scripts/sim-test.ts",
+    "test:net": "tsx scripts/net-test.ts",
+    "test:browser": "tsx scripts/smoke.ts && tsx scripts/layout-check.ts && tsx scripts/moetality-check.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@fontsource/teko": "^5.3.1",
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "concurrently": "^9.1.0",
+    "cross-env": "^10.1.0",
+    "phaser": "^3.87.0",
+    "puppeteer-core": "^23.10.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
