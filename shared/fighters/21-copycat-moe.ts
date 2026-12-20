@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 21: purple hood, glowing eyes Moe. Steals the opponent's special for one use.
 export default defineFighter({
@@ -18,7 +18,7 @@ export default defineFighter({
   sounds: { special: 'specials/steal_swirl' },
   art: {
     portrait: bottomPortrait(9),
-    head: tileHead(bottomTile(9), 10, 0, 94, 94),
+    head: tileHead('bottom', 9),
     body: {
       skin: 0xb07a5c, top: 0x4a1f6b, pants: 0x221030, accent: 0xa05cff, gloves: 0x2a1438, boots: 0x160a20,
       sleeves: 'long', build: 1, extras: ['robe'], aura: 0xa05cff,

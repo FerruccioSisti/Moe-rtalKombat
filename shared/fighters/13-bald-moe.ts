@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 13: bald sunglasses Moe. Grapples and ground pound.
 export default defineFighter({
@@ -18,7 +18,7 @@ export default defineFighter({
   sounds: { special: 'specials/ground_pound' },
   art: {
     portrait: bottomPortrait(1),
-    head: tileHead(bottomTile(1), 14, 0, 88, 94),
+    head: tileHead('bottom', 1, -5),
     body: {
       skin: 0xb88062, top: 0x5a2b20, pants: 0x2a1c18, accent: 0xa8742e, gloves: 0x3a2418, boots: 0x1e1410,
       sleeves: 'none', build: 1.25, extras: ['robe', 'bracers'],

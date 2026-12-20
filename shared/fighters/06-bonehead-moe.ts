@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 6: skull mask Moe. Slow, heavy, armored.
 export default defineFighter({
@@ -20,7 +20,7 @@ export default defineFighter({
   sounds: { special: 'specials/heavy_stomp' },
   art: {
     portrait: topPortrait(5),
-    head: tileHead(topTile(5), 14, 0, 88, 90),
+    head: tileHead('top', 5),
     body: {
       skin: 0xa87a5c, top: 0x1c1a1a, pants: 0x232020, accent: 0xd8cfb8, gloves: 0x2a2624, boots: 0x161414,
       armor: 0x6a5a40, sleeves: 'none', build: 1.3, height: 1.05, extras: ['shoulderpads', 'skullbelt', 'chains'],

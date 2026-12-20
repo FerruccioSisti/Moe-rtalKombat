@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 14: red headband Moe. Fireball.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/fireball' },
   art: {
     portrait: bottomPortrait(2),
-    head: tileHead(bottomTile(2), 12, 0, 90, 94),
+    head: tileHead('bottom', 2),
     body: {
       skin: 0xc08a68, top: 0xc08a68, pants: 0x1e1a1a, accent: 0xa82525, gloves: 0x6a1a1a, boots: 0x1a1414,
       sleeves: 'none', build: 1, extras: ['sash', 'bracers'],

@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 11: winged helmet Moe. Dash attack.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/dash' },
   art: {
     portrait: topPortrait(10),
-    head: tileHead(topTile(10), 10, 0, 96, 90),
+    head: tileHead('top', 10),
     body: {
       skin: 0xb27c5c, top: 0x1d2333, pants: 0x1a1d28, accent: 0xb0812f, gloves: 0x6a5020, boots: 0x2a2014,
       armor: 0xb0812f, sleeves: 'short', build: 1, extras: ['shoulderpads', 'wings', 'bracers'],

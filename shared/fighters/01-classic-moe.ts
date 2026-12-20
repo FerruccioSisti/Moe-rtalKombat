@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 1 (top row). Default P1 pick.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/energy_punch' },
   art: {
     portrait: topPortrait(0),
-    head: tileHead(topTile(0), 14, 0, 84, 90),
+    head: tileHead('top', 0, -5),
     body: {
       skin: 0xc98e6b, top: 0x3b2a26, pants: 0x2b211f, accent: 0xb8893a, gloves: 0x3a2618, boots: 0x2a1a12,
       cape: 0x9a1c1c, armor: 0x5c4a40, sleeves: 'short', build: 1.05, extras: ['cape', 'shoulderpads', 'bracers'],

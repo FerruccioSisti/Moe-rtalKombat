@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 15: blue lightning eyes Moe. Lightning dive.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/lightning_dive' },
   art: {
     portrait: bottomPortrait(3),
-    head: tileHead(bottomTile(3), 8, 0, 98, 94),
+    head: tileHead('bottom', 3),
     body: {
       skin: 0xb88062, top: 0x1d2230, pants: 0x181c28, accent: 0x4aa8ff, gloves: 0x252a38, boots: 0x14161e,
       sleeves: 'long', build: 1, extras: ['sash', 'bracers'], aura: 0x4aa8ff,

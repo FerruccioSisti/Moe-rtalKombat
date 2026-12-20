@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 18: green glowing mask Moe. Acid spit, can turn briefly invisible.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/acid_spit' },
   art: {
     portrait: bottomPortrait(6),
-    head: tileHead(bottomTile(6), 12, 0, 92, 94),
+    head: tileHead('bottom', 6),
     body: {
       skin: 0xa87458, top: 0x2c3a24, pants: 0x1e2618, accent: 0x6cff3a, gloves: 0x2a3420, boots: 0x161c12,
       sleeves: 'long', build: 1, extras: ['robe', 'sash'], aura: 0x6cff3a,

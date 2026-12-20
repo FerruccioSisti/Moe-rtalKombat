@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 3: blue-mask ninja Moe. Ice blast that freezes briefly.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/ice_blast' },
   art: {
     portrait: topPortrait(2),
-    head: tileHead(topTile(2), 16, 0, 84, 88),
+    head: tileHead('top', 2),
     body: {
       skin: 0xbb8466, top: 0x1b1f2a, pants: 0x181b24, accent: 0x2a62d8, gloves: 0x22252e, boots: 0x14161c,
       sleeves: 'long', build: 1, extras: ['sash', 'bracers'], aura: 0x66c8ff,

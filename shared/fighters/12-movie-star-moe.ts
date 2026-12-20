@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 12 (bottom row): sunglasses Moe. Show-off movie star, split punch. Default P2 pick.
 export default defineFighter({
@@ -18,7 +18,7 @@ export default defineFighter({
   sounds: { special: 'specials/split_punch' },
   art: {
     portrait: bottomPortrait(0),
-    head: tileHead(bottomTile(0), 12, 0, 90, 94),
+    head: tileHead('bottom', 0),
     body: {
       skin: 0xc28c6a, top: 0x8a1d1d, pants: 0x2b3a55, accent: 0x1a1a1a, gloves: 0xc28c6a, boots: 0x1a1414,
       sleeves: 'long', build: 1, extras: ['jacket', 'collar'],

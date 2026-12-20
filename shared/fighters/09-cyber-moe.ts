@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 9: red visor cyborg Moe. Eye laser projectile.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/eye_laser' },
   art: {
     portrait: topPortrait(8),
-    head: tileHead(topTile(8), 12, 0, 92, 88),
+    head: tileHead('top', 8),
     body: {
       skin: 0xb07c5e, top: 0x3c4048, pants: 0x2a2c32, accent: 0xd0302a, gloves: 0x50545c, boots: 0x22242a,
       armor: 0x6a707a, sleeves: 'long', pattern: 'circuit', build: 1.05, extras: ['shoulderpads'],

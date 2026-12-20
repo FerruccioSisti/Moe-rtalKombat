@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 7: tan hood + sunglasses Moe. Smug counter stance.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/counter_ding' },
   art: {
     portrait: topPortrait(6),
-    head: tileHead(topTile(6), 14, 0, 88, 88),
+    head: tileHead('top', 6),
     body: {
       skin: 0xb98262, top: 0x8a6a3e, pants: 0x2e2620, accent: 0xc9a46a, gloves: 0x4a3a28, boots: 0x231c16,
       sleeves: 'long', build: 1, extras: ['robe'],

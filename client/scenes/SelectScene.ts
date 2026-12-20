@@ -2,7 +2,7 @@
 import Phaser from 'phaser';
 import { ROSTER, GRID_COLS, DEFAULT_P1, DEFAULT_P2 } from '../../shared/fighters';
 import { FighterView, demoFighter } from '../render/fighterView';
-import { portraitKey, text, FONT } from '../render/art';
+import { portraitKey, text, FONT, fitPortrait } from '../render/art';
 import { input } from '../input';
 import { audio } from '../audio';
 import { settings, saveSettings } from '../settings';
@@ -188,8 +188,7 @@ export class SelectScene extends Phaser.Scene {
       const y = GRID_Y0 + row * (TILE_H + GAP) + TILE_H / 2;
       const c = this.add.container(x, y).setDepth(20);
       const frame = this.add.rectangle(0, 0, TILE_W, TILE_H, 0x120a0a).setStrokeStyle(2, f.honorary ? 0xf2c76a : 0x9a7432);
-      const pic = this.add.image(0, -9, 'select', portraitKey(i));
-      pic.setDisplaySize(TILE_W - 6, TILE_H - 24);
+      const pic = fitPortrait(this.add.image(0, 0, 'select', portraitKey(i)), 0, -9, TILE_W - 6, TILE_H - 24);
       const plate = this.add.rectangle(0, TILE_H / 2 - 10, TILE_W - 4, 18, 0x000000, 0.75);
       c.add([frame, pic, plate]);
       if (f.honorary) {

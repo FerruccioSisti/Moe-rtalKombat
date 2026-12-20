@@ -9,7 +9,7 @@ import type { MatchState, GameEvent } from '../../shared/sim/types';
 import { TICK_MS, FLOOR_Y } from '../../shared/constants';
 import { FighterView } from '../render/fighterView';
 import { Effects } from '../render/effects';
-import { portraitKey, text, goldImage } from '../render/art';
+import { portraitKey, text, goldImage, fitPortrait } from '../render/art';
 import { input } from '../input';
 import { audio } from '../audio';
 import { settings, saveSettings } from '../settings';
@@ -130,8 +130,7 @@ export class FightScene extends Phaser.Scene {
     for (const side of [0, 1] as const) {
       const px = side === 0 ? 34 : 1246;
       this.add.rectangle(px, 58, 56, 48, 0x120a0a).setStrokeStyle(2, side === 0 ? 0xff3a2a : 0x3a7aff).setDepth(51);
-      const pic = this.add.image(px, 58, 'select', portraitKey(this.fids[side])).setDepth(52);
-      pic.setDisplaySize(52, 44);
+      const pic = fitPortrait(this.add.image(px, 58, 'select', portraitKey(this.fids[side])).setDepth(52), px, 58, 52, 44);
       if (side === 1) pic.setFlipX(true);
       this.portraits.push(pic);
       const nx = side === 0 ? 70 : 1210;
@@ -158,7 +157,7 @@ export class FightScene extends Phaser.Scene {
       if (this.mode === 'practice' && side === 1) s += '  ·  CPU';
       this.nameTexts[side].setText(s);
       this.nameTexts[side].setScale(Math.min(1, 470 / Math.max(1, this.nameTexts[side].width)));
-      this.portraits[side].setFrame(portraitKey(this.fids[side]));
+      fitPortrait(this.portraits[side].setFrame(portraitKey(this.fids[side])), side === 0 ? 34 : 1246, 58, 52, 44);
     }
   }
 

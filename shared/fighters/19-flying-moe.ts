@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 19: long hair Moe. Flying kick.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/flying_kick' },
   art: {
     portrait: bottomPortrait(7),
-    head: tileHead(bottomTile(7), 12, 0, 92, 94),
+    head: tileHead('bottom', 7),
     body: {
       skin: 0xb88062, top: 0x4a3020, pants: 0x6a5a44, accent: 0x2a1a10, gloves: 0x4a3020, boots: 0x2a1c12,
       sleeves: 'none', build: 1, extras: ['bracers', 'sash'],

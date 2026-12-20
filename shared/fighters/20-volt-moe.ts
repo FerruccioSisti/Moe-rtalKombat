@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 20: purple lightning eyes Moe. Chain lightning.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/chain_lightning' },
   art: {
     portrait: bottomPortrait(8),
-    head: tileHead(bottomTile(8), 8, 0, 98, 94),
+    head: tileHead('bottom', 8),
     body: {
       skin: 0xb88062, top: 0x4a1c22, pants: 0x241418, accent: 0xb04cff, gloves: 0x3a1a2a, boots: 0x1a1014,
       armor: 0x5a3040, sleeves: 'long', build: 1, extras: ['shoulderpads', 'sash'], aura: 0xc060ff,

@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 10: gold crown Moe. Big hammer slam, slow.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/hammer_slam' },
   art: {
     portrait: topPortrait(9),
-    head: tileHead(topTile(9), 12, 0, 92, 90),
+    head: tileHead('top', 9),
     body: {
       skin: 0xb27c5c, top: 0x3a2a1a, pants: 0x2a1e14, accent: 0xc9a24a, gloves: 0x5a4020, boots: 0x22180f,
       armor: 0xc9a24a, cape: 0x5a1a1a, sleeves: 'short', build: 1.2, extras: ['shoulderpads', 'cape', 'hammer'],

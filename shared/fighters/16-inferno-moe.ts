@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 16: gold-mask hooded Moe. Fire burst around himself.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/fire_burst' },
   art: {
     portrait: bottomPortrait(4),
-    head: tileHead(bottomTile(4), 10, 0, 94, 94),
+    head: tileHead('bottom', 4),
     body: {
       skin: 0xa87458, top: 0x1b2235, pants: 0x161b28, accent: 0xc8962e, gloves: 0x2a2a30, boots: 0x121418,
       sleeves: 'long', build: 1, extras: ['robe', 'sash'], aura: 0xff8020,

@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, topPortrait, topTile, tileHead } from './types';
+import { defineFighter, baseStats, topPortrait, tileHead } from './types';
 
 // Slot 4: hooded Moe. Quick teleport behind the opponent.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/teleport' },
   art: {
     portrait: topPortrait(3),
-    head: tileHead(topTile(3), 12, 0, 92, 88),
+    head: tileHead('top', 3),
     body: {
       skin: 0xb27a58, top: 0x4a3424, pants: 0x2c2018, accent: 0x9a7a55, gloves: 0x3a2a1e, boots: 0x221810,
       sleeves: 'long', build: 1, extras: ['robe'],

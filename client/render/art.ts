@@ -23,6 +23,22 @@ export function buildPortraits(scene: Phaser.Scene) {
   });
 }
 
+/**
+ * Shows a portrait at w x h centred on (x, y) without stretching it: scales it to cover the box and
+ * trims the overflow (sides centred, top/bottom biased upward so foreheads survive and chins aren't lost).
+ * Call again after setFrame(), since portraits differ in size.
+ */
+export function fitPortrait(img: Phaser.GameObjects.Image, x: number, y: number, w: number, h: number) {
+  const fw = img.frame.width, fh = img.frame.height;
+  const s = Math.max(w / fw, h / fh);
+  const cw = w / s, ch = h / s;
+  const cx = (fw - cw) / 2, cy = (fh - ch) * 0.4;
+  img.setScale(s).setCrop(cx, cy, cw, ch);
+  // The crop doesn't move the image's origin, so shift it to put the visible part at (x, y).
+  img.setPosition(x - (cx + cw / 2 - fw / 2) * s, y - (cy + ch / 2 - fh / 2) * s);
+  return img;
+}
+
 /** Head cutouts: crop, clip to a soft-edged ellipse. */
 export function buildHeads(scene: Phaser.Scene) {
   ROSTER.forEach((f, i) => {

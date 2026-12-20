@@ -1,4 +1,4 @@
-import { defineFighter, baseStats, bottomPortrait, bottomTile, tileHead } from './types';
+import { defineFighter, baseStats, bottomPortrait, tileHead } from './types';
 
 // Slot 17: war paint Moe. Rage mode that boosts damage at low health.
 export default defineFighter({
@@ -17,7 +17,7 @@ export default defineFighter({
   sounds: { special: 'specials/rage_mode' },
   art: {
     portrait: bottomPortrait(5),
-    head: tileHead(bottomTile(5), 12, 0, 90, 94),
+    head: tileHead('bottom', 5),
     body: {
       skin: 0xb07a5c, top: 0x1b1b1b, pants: 0x3d4030, accent: 0xa02020, gloves: 0x2a2a2a, boots: 0x1a1a14,
       sleeves: 'none', build: 1.1, extras: ['warpaint', 'bracers'],

@@ -159,11 +159,32 @@ export const baseStats: FighterStats = {
   armor: false,
 };
 
-// Helpers for the grid crops in character_select.png (1672 x 941).
-export const topTile = (i: number) => ({ x: Math.round(183 + i * 119.6), y: 614 });
-export const bottomTile = (i: number) => ({ x: Math.round(177 + i * 120.5), y: 739 });
-export const topPortrait = (i: number): CropRect => ({ src: 'select', ...topTile(i), w: 114, h: 88 });
-export const bottomPortrait = (i: number): CropRect => ({ src: 'select', ...bottomTile(i), w: 114, h: 96 });
-/** Head crop relative to a tile: dx/dy offset inside the tile, w/h size. */
-export const tileHead = (t: { x: number; y: number }, dx = 16, dy = 0, w = 82, h = 88): CropRect =>
-  ({ src: 'select', x: t.x + dx, y: t.y + dy, w, h });
+// Grid crops in character_select.png (1672 x 941). The tiles in the art are NOT evenly spaced, so
+// these are the measured frame-line positions (shared boundary between neighbouring tiles), not a formula.
+const GRID = {
+  top: { xs: [181, 302, 424, 545, 665, 781, 896, 1010, 1128, 1252, 1371, 1493], top: 611, label: 700 },
+  bottom: { xs: [175, 299, 423, 545, 665, 781, 897, 1016, 1131, 1254, 1371], top: 736, label: 835 },
+} as const;
+/** Pixels trimmed inside each frame line so no frame shows in the crop. */
+const INSET = 6;
+
+/** Picture area of a grid tile: inside the frame, above the "MOE" name plate. */
+export function tileArea(row: 'top' | 'bottom', i: number) {
+  const g = GRID[row];
+  const x = g.xs[i] + INSET;
+  const y = g.top + 4;
+  return { x, y, w: g.xs[i + 1] - INSET - x, h: g.label - y };
+}
+export const topPortrait = (i: number): CropRect => ({ src: 'select', ...tileArea('top', i) });
+export const bottomPortrait = (i: number): CropRect => ({ src: 'select', ...tileArea('bottom', i) });
+
+/**
+ * Head crop for the paper doll: centred on the tile, `wFrac` of the tile's width.
+ * dx nudges it sideways for faces that sit off-centre in the art.
+ */
+export function tileHead(row: 'top' | 'bottom', i: number, dx = 0, wFrac = 0.8): CropRect {
+  const a = tileArea(row, i);
+  const w = Math.min(a.w, Math.round(a.w * wFrac));
+  const x = Math.max(a.x, Math.min(a.x + a.w - w, Math.round(a.x + (a.w - w) / 2 + dx)));
+  return { src: 'select', x, y: a.y, w, h: a.h };
+}
